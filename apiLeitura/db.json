@@ -1,0 +1,69 @@
+{
+  "livros": [
+    {
+      "id": "1",
+      "titulo": "As mil partes do meu coração",
+      "autor": "Colleen Hoover",
+      "sinopse": "Merit, uma garota cansada dos segredos e problemas de sua família, que tenta encontrar seu lugar enquanto aprende sobre perdão e amor próprio.",
+      "capaUrl": "https://m.media-amazon.com/images/I/814pUv-EGbL.jpg",
+      "preco": 24.9
+    },
+    {
+      "id": "2",
+      "titulo": "Gritos no silêncio",
+      "autor": "Angela Marsons",
+      "sinopse": "Detetive Kim Stone, investiga assassinatos conectados a um segredo sombrio do passado.",
+      "capaUrl": "https://m.media-amazon.com/images/I/A1fy8ptxiHL._AC_UF1000,1000_QL80_.jpg",
+      "preco": 9.9
+    },
+    {
+      "id": "3",
+      "titulo": "Eu e esse meu coração",
+      "autor": "C.C Hunter",
+      "sinopse": "Leah, recebe o coração de um colega de escola após sua morte misteriosa. Ao investigar o caso com o irmão gêmeo dele, os dois acabam se apaixonando.",
+      "capaUrl": "https://m.media-amazon.com/images/I/81w-GCfqtjL._AC_UF1000,1000_QL80_.jpg",
+      "preco": 40
+    },
+    {
+      "id": "4",
+      "titulo": "O lado feio do amor",
+      "autor": "Colleen Hoover",
+      "sinopse": "Tate e Miles, vivem um relacionamento sem compromisso, mas acabam se envolvendo emocionalmente enquanto enfrentam dores e traumas do passado.",
+      "capaUrl": "https://m.media-amazon.com/images/I/81FEytag46L.jpg",
+      "preco": 22.5
+    },
+    {
+      "id": "5",
+      "titulo": "Vergonha",
+      "autor": "Brittainy Cherry",
+      "sinopse": "Grace e Jackson, duas pessoas machucadas pela vida que acabam se apaixonando enquanto tentam superar suas dores emocionais.",
+      "capaUrl": "https://m.media-amazon.com/images/I/81q6ArMrBTL.jpg",
+      "preco": 60
+    },
+    {
+      "id": "GTjBs8Ef8sE",
+      "titulo": "As coisas que guardamos em segredo (Volume 2)",
+      "autor": " Lucy Score ",
+      "sinopse": "Nash Morgan, um chefe de polícia traumatizado após levar tiros, e Lina Solavita, uma mulher misteriosa que chega à cidade escondendo segredos. Entre provocações, romance e perigo, os dois acabam se aproximando enquanto enfrentam ameaças e sentimentos difíceis de ignorar.",
+      "capaUrl": "https://m.media-amazon.com/images/I/71XzXzjWwlL._UF1000,1000_QL80_.jpg",
+      "preco": 80
+    },
+    {
+      "id": "dRirvDwMN-A",
+      "titulo": "As Coisas que Nunca Superamos (Volume 1)",
+      "autor": "Lucy Score ",
+      "sinopse": "Naomi Witt, que foge do próprio casamento para ajudar a irmã gêmea, mas acaba abandonada sem dinheiro e responsável por uma sobrinha que nem sabia que existia. Em meio ao caos, ela conhece Knox Morgan, um homem rabugento que tenta resistir à conexão entre os dois.",
+      "capaUrl": "https://m.media-amazon.com/images/I/71P+E5nEliL.jpg",
+      "preco": 80
+    },
+    {
+      "id": "XkP500gOqjg",
+      "titulo": "As Coisas que Deixamos para Trás (Sucesso no Tiktok) (Volume 3)",
+      "autor": " Lucy Score",
+      "sinopse": "Lucian Rollins, um empresário frio e obcecado por vingança, e Sloane, uma bibliotecária determinada e cheia de personalidade. Entre provocações e segredos, os dois se envolvem enquanto enfrentam conflitos sobre amor, família e o passado.",
+      "capaUrl": "https://m.media-amazon.com/images/I/716bloHCkZL._AC_UF1000,1000_QL80_.jpg",
+      "preco": 80
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
